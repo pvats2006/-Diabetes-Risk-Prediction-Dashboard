@@ -1,0 +1,136 @@
+[2025-12-05 23:36:40] [INFO] [train] ==== Training logistic_regression ====
+[2025-12-05 23:36:40] [INFO] [train] Loading processed data for logistic_regression...
+[2025-12-05 23:37:21] [INFO] [train] ==== Training logistic_regression ====
+[2025-12-05 23:37:21] [INFO] [train] Loading processed data for logistic_regression...
+[2025-12-05 23:37:27] [INFO] [train] Generating OOF predictions for logistic_regression...
+[2025-12-05 23:37:27] [INFO] [train] Training fold 1/5
+[2025-12-05 23:37:31] [INFO] [train] Training fold 2/5
+[2025-12-05 23:37:35] [INFO] [train] Training fold 3/5
+[2025-12-05 23:37:39] [INFO] [train] Training fold 4/5
+[2025-12-05 23:37:43] [INFO] [train] Training fold 5/5
+[2025-12-05 23:37:49] [INFO] [train] Computing CV metrics for logistic_regression...
+[2025-12-05 23:37:51] [INFO] [train] logistic_regression metrics: {'roc_auc': 0.6947095802175167, 'precision': 0.7544956634172563, 'recall': 0.5951566213698153, 'f1': 0.6654204122633484, 'log_loss': 0.6305870904704793, 'brier_score': 0.22112969711695868, 'confusion_matrix': array([[179199,  84494],
+       [176636, 259671]])}
+[2025-12-05 23:37:55] [INFO] [train] Training final logistic_regression on full data...
+[2025-12-05 23:37:59] [INFO] [train] Saved final logistic_regression model to C:\Users\Admin\OneDrive\Desktop\DIABETES PREDICTION\models\logistic_regression_full.joblib
+[2025-12-05 23:37:59] [INFO] [train] ==== Finished logistic_regression ====
+[2025-12-05 23:37:59] [INFO] [train] ==== Training random_forest ====
+[2025-12-05 23:37:59] [INFO] [train] Loading processed data for random_forest...
+[2025-12-05 23:38:05] [INFO] [train] Generating OOF predictions for random_forest...
+[2025-12-05 23:38:05] [INFO] [train] Training fold 1/5
+[2025-12-05 23:39:45] [INFO] [train] Training fold 2/5
+[2025-12-05 23:41:24] [INFO] [train] Training fold 3/5
+[2025-12-05 23:43:06] [INFO] [train] Training fold 4/5
+[2025-12-05 23:44:46] [INFO] [train] Training fold 5/5
+[2025-12-05 23:45:14] [INFO] [train] ==== Training logistic_regression ====
+[2025-12-05 23:45:14] [INFO] [train] Loading processed data for logistic_regression...
+[2025-12-05 23:45:32] [INFO] [train] Generating OOF predictions for logistic_regression...
+[2025-12-05 23:45:33] [INFO] [train] Training fold 1/5
+[2025-12-05 23:45:41] [INFO] [train] Training fold 2/5
+[2025-12-05 23:45:50] [INFO] [train] Training fold 3/5
+[2025-12-05 23:45:58] [INFO] [train] Training fold 4/5
+[2025-12-05 23:46:06] [INFO] [train] Training fold 5/5
+[2025-12-05 23:46:19] [INFO] [train] Computing CV metrics for logistic_regression...
+[2025-12-05 23:46:22] [INFO] [train] logistic_regression metrics: {'roc_auc': 0.6947095802175167, 'precision': 0.7544956634172563, 'recall': 0.5951566213698153, 'f1': 0.6654204122633484, 'log_loss': 0.6305870904704793, 'brier_score': 0.22112969711695868, 'confusion_matrix': array([[179199,  84494],
+       [176636, 259671]])}
+[2025-12-05 23:46:29] [INFO] [train] Training final logistic_regression on full data...
+[2025-12-05 23:46:38] [INFO] [train] Saved final logistic_regression model to C:\Users\Admin\OneDrive\Desktop\DIABETES PREDICTION\models\logistic_regression_full.joblib
+[2025-12-05 23:46:38] [INFO] [train] ==== Finished logistic_regression ====
+[2025-12-05 23:46:38] [INFO] [train] ==== Training random_forest ====
+[2025-12-05 23:46:38] [INFO] [train] Loading processed data for random_forest...
+[2025-12-05 23:46:42] [INFO] [train] Computing CV metrics for random_forest...
+[2025-12-05 23:46:43] [INFO] [train] random_forest metrics: {'roc_auc': 0.6961880747074533, 'precision': 0.7517735303420542, 'recall': 0.6101208552693401, 'f1': 0.6735804393454984, 'log_loss': 0.6328726392523351, 'brier_score': 0.22159568369959823, 'confusion_matrix': array([[175797,  87896],
+       [170107, 266200]])}
+[2025-12-05 23:46:45] [INFO] [train] Generating OOF predictions for random_forest...
+[2025-12-05 23:46:45] [INFO] [train] Training fold 1/5
+[2025-12-05 23:46:47] [INFO] [train] Training final random_forest on full data...
+[2025-12-05 23:49:56] [INFO] [train] Training fold 2/5
+[2025-12-05 23:50:43] [INFO] [train] Saved final random_forest model to C:\Users\Admin\OneDrive\Desktop\DIABETES PREDICTION\models\random_forest_full.joblib
+[2025-12-05 23:50:44] [INFO] [train] ==== Finished random_forest ====
+[2025-12-05 23:50:44] [INFO] [train] ==== Training lightgbm ====
+[2025-12-05 23:50:44] [INFO] [train] Loading processed data for lightgbm...
+[2025-12-05 23:51:02] [INFO] [train] Generating OOF predictions for lightgbm...
+[2025-12-05 23:51:03] [INFO] [train] Training fold 1/5
+[2025-12-05 23:51:57] [INFO] [train] Training fold 3/5
+[2025-12-05 23:53:33] [INFO] [train] Training fold 4/5
+[2025-12-05 23:55:09] [INFO] [train] Training fold 5/5
+[2025-12-05 23:56:52] [INFO] [train] Computing CV metrics for random_forest...
+[2025-12-05 23:56:54] [INFO] [train] random_forest metrics: {'roc_auc': 0.6961880747074533, 'precision': 0.7517735303420542, 'recall': 0.6101208552693401, 'f1': 0.6735804393454984, 'log_loss': 0.6328726392523351, 'brier_score': 0.22159568369959823, 'confusion_matrix': array([[175797,  87896],
+       [170107, 266200]])}
+[2025-12-05 23:56:58] [INFO] [train] Training final random_forest on full data...
+[2025-12-05 23:58:59] [INFO] [train] Saved final random_forest model to C:\Users\Admin\OneDrive\Desktop\DIABETES PREDICTION\models\random_forest_full.joblib
+[2025-12-05 23:58:59] [INFO] [train] ==== Finished random_forest ====
+[2025-12-05 23:58:59] [INFO] [train] ==== Training lightgbm ====
+[2025-12-05 23:58:59] [INFO] [train] Loading processed data for lightgbm...
+[2025-12-05 23:59:07] [INFO] [train] Generating OOF predictions for lightgbm...
+[2025-12-05 23:59:07] [INFO] [train] Training fold 1/5
+[2025-12-05 23:59:09] [INFO] [train] Training fold 2/5
+[2025-12-05 23:59:53] [INFO] [train] Training fold 3/5
+[2025-12-05 23:59:53] [INFO] [train] Training fold 2/5
+[2025-12-06 00:00:37] [INFO] [train] Training fold 4/5
+[2025-12-06 00:00:37] [INFO] [train] Training fold 3/5
+[2025-12-06 00:01:21] [INFO] [train] Training fold 4/5
+[2025-12-06 00:01:29] [INFO] [train] Training fold 5/5
+[2025-12-06 00:02:04] [INFO] [train] Training fold 5/5
+[2025-12-06 00:02:19] [INFO] [train] Computing CV metrics for lightgbm...
+[2025-12-06 00:02:21] [INFO] [train] lightgbm metrics: {'roc_auc': 0.7255952430222984, 'precision': 0.7067106189887887, 'recall': 0.8417123722516485, 'f1': 0.7683263229357683, 'log_loss': 0.5839047927514155, 'brier_score': 0.20054434075537816, 'confusion_matrix': array([[111284, 152409],
+       [ 69062, 367245]])}
+[2025-12-06 00:02:25] [INFO] [train] Training final lightgbm on full data...
+[2025-12-06 00:02:49] [INFO] [train] Computing CV metrics for lightgbm...
+[2025-12-06 00:02:51] [INFO] [train] lightgbm metrics: {'roc_auc': 0.7255952430222984, 'precision': 0.7067106189887887, 'recall': 0.8417123722516485, 'f1': 0.7683263229357683, 'log_loss': 0.5839047927514155, 'brier_score': 0.20054434075537816, 'confusion_matrix': array([[111284, 152409],
+       [ 69062, 367245]])}
+[2025-12-06 00:02:55] [INFO] [train] Training final lightgbm on full data...
+[2025-12-06 00:03:01] [INFO] [train] Saved final lightgbm model to C:\Users\Admin\OneDrive\Desktop\DIABETES PREDICTION\models\lightgbm_full.joblib
+[2025-12-06 00:03:01] [INFO] [train] ==== Finished lightgbm ====
+[2025-12-06 00:03:32] [INFO] [train] Saved final lightgbm model to C:\Users\Admin\OneDrive\Desktop\DIABETES PREDICTION\models\lightgbm_full.joblib
+[2025-12-06 00:03:32] [INFO] [train] ==== Finished lightgbm ====
+[2025-12-06 00:24:13] [INFO] [train] ==== Training logistic_regression ====
+[2025-12-06 00:24:13] [INFO] [train] Loading processed data for logistic_regression...
+[2025-12-06 00:24:19] [INFO] [train] Generating OOF predictions for logistic_regression...
+[2025-12-06 00:24:19] [INFO] [train] Training fold 1/5
+[2025-12-06 00:24:23] [INFO] [train] Training fold 2/5
+[2025-12-06 00:24:27] [INFO] [train] Training fold 3/5
+[2025-12-06 00:24:31] [INFO] [train] Training fold 4/5
+[2025-12-06 00:24:34] [INFO] [train] Training fold 5/5
+[2025-12-06 00:24:41] [INFO] [train] Computing CV metrics for logistic_regression...
+[2025-12-06 00:24:42] [INFO] [train] logistic_regression metrics: {'roc_auc': 0.6947095802175167, 'accuracy': 0.6269571428571429, 'precision': 0.7544956634172563, 'recall': 0.5951566213698153, 'f1': 0.6654204122633484, 'log_loss': 0.6305870904704793, 'brier_score': 0.22112969711695868, 'confusion_matrix': array([[179199,  84494],
+       [176636, 259671]])}
+[2025-12-06 00:24:45] [INFO] [train] Training final logistic_regression on full data...
+[2025-12-06 00:24:50] [INFO] [train] Saved final logistic_regression model to C:\Users\Admin\OneDrive\Desktop\DIABETES PREDICTION\models\logistic_regression_full.joblib
+[2025-12-06 00:24:50] [INFO] [train] ==== Finished logistic_regression ====
+[2025-12-06 00:24:50] [INFO] [train] ==== Training random_forest ====
+[2025-12-06 00:24:50] [INFO] [train] Loading processed data for random_forest...
+[2025-12-06 00:24:56] [INFO] [train] Generating OOF predictions for random_forest...
+[2025-12-06 00:24:56] [INFO] [train] Training fold 1/5
+[2025-12-06 00:26:32] [INFO] [train] Training fold 2/5
+[2025-12-06 00:28:08] [INFO] [train] Training fold 3/5
+[2025-12-06 00:29:43] [INFO] [train] Training fold 4/5
+[2025-12-06 00:31:18] [INFO] [train] Training fold 5/5
+[2025-12-06 00:32:57] [INFO] [train] Computing CV metrics for random_forest...
+[2025-12-06 00:32:59] [INFO] [train] random_forest metrics: {'roc_auc': 0.6961880747074533, 'accuracy': 0.6314242857142857, 'precision': 0.7517735303420542, 'recall': 0.6101208552693401, 'f1': 0.6735804393454984, 'log_loss': 0.6328726392523351, 'brier_score': 0.22159568369959823, 'confusion_matrix': array([[175797,  87896],
+       [170107, 266200]])}
+[2025-12-06 00:33:02] [INFO] [train] Training final random_forest on full data...
+[2025-12-06 00:35:03] [INFO] [train] Saved final random_forest model to C:\Users\Admin\OneDrive\Desktop\DIABETES PREDICTION\models\random_forest_full.joblib
+[2025-12-06 00:35:03] [INFO] [train] ==== Finished random_forest ====
+[2025-12-06 00:35:03] [INFO] [train] ==== Training lightgbm ====
+[2025-12-06 00:35:03] [INFO] [train] Loading processed data for lightgbm...
+[2025-12-06 00:35:09] [INFO] [train] Generating OOF predictions for lightgbm...
+[2025-12-06 00:35:09] [INFO] [train] Training fold 1/5
+[2025-12-06 00:35:45] [INFO] [train] Training fold 2/5
+[2025-12-06 00:36:18] [INFO] [train] Training fold 3/5
+[2025-12-06 00:36:51] [INFO] [train] Training fold 4/5
+[2025-12-06 00:37:25] [INFO] [train] Training fold 5/5
+[2025-12-06 00:38:01] [INFO] [train] Computing CV metrics for lightgbm...
+[2025-12-06 00:38:03] [INFO] [train] lightgbm metrics: {'roc_auc': 0.7255952430222984, 'accuracy': 0.6836128571428571, 'precision': 0.7067106189887887, 'recall': 0.8417123722516485, 'f1': 0.7683263229357683, 'log_loss': 0.5839047927514155, 'brier_score': 0.20054434075537816, 'confusion_matrix': array([[111284, 152409],
+       [ 69062, 367245]])}
+[2025-12-06 00:38:06] [INFO] [train] Training final lightgbm on full data...
+[2025-12-06 00:38:37] [INFO] [train] Saved final lightgbm model to C:\Users\Admin\OneDrive\Desktop\DIABETES PREDICTION\models\lightgbm_full.joblib
+[2025-12-06 00:38:37] [INFO] [train] ==== Finished lightgbm ====
+[2025-12-06 00:57:19] [INFO] [train] ==== Training logistic_regression ====
+[2025-12-06 00:57:19] [INFO] [train] Loading processed data for logistic_regression...
+[2025-12-06 00:57:26] [INFO] [train] Generating OOF predictions for logistic_regression...
+[2025-12-06 00:57:26] [INFO] [train] Training fold 1/5
+[2025-12-06 00:57:29] [INFO] [train] Training fold 2/5
+[2025-12-06 00:57:34] [INFO] [train] Training fold 3/5
+[2025-12-06 00:57:38] [INFO] [train] Training fold 4/5
+[2025-12-06 00:57:42] [INFO] [train] Training fold 5/5

@@ -1,0 +1,8 @@
+# Ignore large data + cache
+data/
+__pycache__/
+*.pyc
+
+# Optional: if you don't want to track big CSV outputs
+submission.csv
+

@@ -1,0 +1,18 @@
+[2025-12-06 00:08:04] [INFO] [blend] === Weighted Blending ===
+[2025-12-06 00:08:04] [INFO] [blend] Performing weighted average blend...
+[2025-12-06 00:08:06] [INFO] [blend] Weighted blend metrics: {'roc_auc': 0.718220389499936, 'precision': 0.7285167648878611, 'recall': 0.7610214825799265, 'f1': 0.7444144646057925, 'log_loss': 0.5979920810811271, 'brier_score': 0.20619190660559686, 'confusion_matrix': array([[139958, 123735],
+       [104268, 332039]])}
+[2025-12-06 00:08:12] [INFO] [blend] === Stacking Blending ===
+[2025-12-06 00:08:12] [INFO] [blend] Performing stacking (meta-model) blend...
+[2025-12-06 00:08:14] [INFO] [blend] Stacking blend metrics: {'roc_auc': 0.7261240646161294, 'precision': 0.7098281800353202, 'recall': 0.8337134173872984, 'f1': 0.766799260510012, 'log_loss': 0.585130193305445, 'brier_score': 0.200772022915263, 'confusion_matrix': array([[114993, 148700],
+       [ 72552, 363755]])}
+[2025-12-06 00:08:19] [INFO] [blend] Stacker meta-model saved to C:\Users\Admin\OneDrive\Desktop\DIABETES PREDICTION\models\stacker_logreg.joblib
+[2025-12-06 00:40:09] [INFO] [blend] === Weighted Blending ===
+[2025-12-06 00:40:09] [INFO] [blend] Performing weighted average blend...
+[2025-12-06 00:40:11] [INFO] [blend] Weighted blend metrics: {'roc_auc': 0.718220389499936, 'accuracy': 0.6742814285714286, 'precision': 0.7285167648878611, 'recall': 0.7610214825799265, 'f1': 0.7444144646057925, 'log_loss': 0.5979920810811271, 'brier_score': 0.2061919066055968, 'confusion_matrix': array([[139958, 123735],
+       [104268, 332039]])}
+[2025-12-06 00:40:16] [INFO] [blend] === Stacking Blending ===
+[2025-12-06 00:40:16] [INFO] [blend] Performing stacking (meta-model) blend...
+[2025-12-06 00:40:18] [INFO] [blend] Stacking blend metrics: {'roc_auc': 0.7261240646161294, 'accuracy': 0.6839257142857142, 'precision': 0.7098281800353202, 'recall': 0.8337134173872984, 'f1': 0.766799260510012, 'log_loss': 0.585130193305445, 'brier_score': 0.200772022915263, 'confusion_matrix': array([[114993, 148700],
+       [ 72552, 363755]])}
+[2025-12-06 00:40:24] [INFO] [blend] Stacker meta-model saved to C:\Users\Admin\OneDrive\Desktop\DIABETES PREDICTION\models\stacker_logreg.joblib
